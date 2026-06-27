@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;900&display=swap');
+
+:root {
+  /* Fonts */
+  --font-arabic-calligraphy: 'Amiri', serif;
+  --font-arabic-ui: 'Tajawal', sans-serif;
+
+  /* === أخضر فاتح ممزوج بالأبيض (Light Green + White) === */
+  --bg-primary: #eef9f3;          /* أخضر نعناعي فاتح جداً - خلفية الصفحة الرئيسية */
+  --bg-secondary: #dff2e8;        /* أخضر فاتح للأقسام المتناوبة */
+  --bg-tertiary: #ceeadb;         /* أخضر فاتح أكثر تشبعاً للحدود والخلفيات */
+  
+  --surface-primary: #ffffff;     /* أبيض نقي للبطاقات - قراءة مريحة */
+  --surface-secondary: #f4fbf7;   /* أبيض مع لمسة خضراء خفيفة */
+  --surface-hover: #e2f5eb;       /* أخضر ناعم عند التحويم */
+
+  /* Primary Emerald Green Palette */
+  --color-emerald: #0d7a4e;        /* Rich, deep emerald green */
+  --color-emerald-light: #16a264;  /* Brighter mid-green */
+  --color-emerald-dark: #084f32;   /* Deep forest green */
+  --color-emerald-pale: #d1ead9;   /* Very pale mint for backgrounds */
+
+  /* Gold Accents (from the calligraphy/brand image) */
+  --color-gold: #b5860d;
+  --color-gold-hover: #8a650a;
+  --color-gold-dark: #6b4e07;
+  --color-gold-pale: #fdf3dc;
+
+  /* Sage/Olive Accents */
+  --color-wood: #4a7c5e;
+  --color-wood-light: #7aaa8c;
+  --color-wood-dark: #26503a;
+
+  --text-primary: #0d2118;         /* Very dark forest green - high contrast */
+  --text-secondary: #2d5042;       /* Forest green for secondary text */
+  --text-muted: #6b8c7a;           /* Muted sage green */
+
+  --border-color: rgba(13, 122, 78, 0.15);
+  --border-focus: rgba(13, 122, 78, 0.45);
+
+  --shadow-sm: 0 1px 3px rgba(13, 122, 78, 0.06);
+  --shadow-md: 0 4px 12px rgba(13, 122, 78, 0.1), 0 2px 4px rgba(0,0,0,0.03);
+  --shadow-lg: 0 12px 24px rgba(13, 122, 78, 0.12), 0 4px 8px rgba(0,0,0,0.04);
+  --shadow-gold: 0 4px 20px rgba(181, 134, 13, 0.18);
+  --shadow-emerald: 0 4px 20px rgba(13, 122, 78, 0.2);
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s ease;
+
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+}
+
+/* === Dark Emerald Theme (toggled via data-theme="dark") === */
+[data-theme="dark"] {
+  --bg-primary: #05100a;
+  --bg-secondary: #0a1a11;
+  --bg-tertiary: #102418;
+  
+  --surface-primary: #0d1f15;
+  --surface-secondary: #142a1e;
+  --surface-hover: #1d3c2a;
+
+  --color-emerald: #22c55e;
+  --color-emerald-light: #4ade80;
+  --color-emerald-dark: #15803d;
+  --color-emerald-pale: #052e16;
+
+  --color-gold: #eab308;
+  --color-gold-hover: #ca8a04;
+  --color-gold-dark: #854d0e;
+  --color-gold-pale: #1c1200;
+
+  --color-wood: #4a7c5e;
+  --color-wood-light: #7aaa8c;
+  --color-wood-dark: #26503a;
+
+  --text-primary: #e8f5ed;
+  --text-secondary: #92c9aa;
+  --text-muted: #5a8c70;
+
+  --border-color: rgba(34, 197, 94, 0.15);
+  --border-focus: rgba(34, 197, 94, 0.5);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.4);
+  --shadow-gold: 0 4px 20px rgba(234, 179, 8, 0.2);
+  --shadow-emerald: 0 4px 20px rgba(34, 197, 94, 0.2);
+}

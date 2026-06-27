@@ -1,0 +1,192 @@
+/* Reset and Global Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  direction: rtl;
+}
+
+body {
+  font-family: var(--font-arabic-ui);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+  overflow-x: hidden;
+  padding-bottom: 90px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb {
+  background: var(--color-emerald-pale);
+  border-radius: var(--border-radius-full);
+  border: 2px solid var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-emerald); }
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Layout */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+section {
+  padding: 80px 0;
+  position: relative;
+}
+
+section:nth-of-type(even) {
+  background-color: var(--bg-secondary);
+}
+
+/* These sections manage their own backgrounds */
+.hero,
+.stats-banner,
+.footer {
+  background-color: initial;
+}
+
+/* Section Header */
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-arabic-calligraphy);
+  color: var(--color-emerald-dark);
+}
+
+[data-theme="dark"] .section-header h2 {
+  color: var(--color-emerald);
+}
+
+.section-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-emerald), var(--color-gold));
+  border-radius: var(--border-radius-full);
+}
+
+.section-header p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  max-width: 620px;
+  margin: 20px auto 0;
+}
+
+/* Utilities */
+.text-center { text-align: center; }
+.text-gold { color: var(--color-gold); }
+.text-emerald { color: var(--color-emerald); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: var(--border-radius-md);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-emerald), var(--color-emerald-dark));
+  color: #ffffff;
+  box-shadow: var(--shadow-emerald);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--color-emerald-light), var(--color-emerald));
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(13, 122, 78, 0.35);
+}
+
+.btn-outline {
+  border: 2px solid var(--color-emerald);
+  color: var(--color-emerald);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-emerald);
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-emerald);
+}
+
+/* Grid */
+.grid { display: grid; gap: 30px; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+/* ============================================================
+   Green Decorative Pattern Line (used as section dividers)
+   ============================================================ */
+.section-divider {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-emerald-dark), var(--color-emerald), var(--color-gold));
+  border-radius: var(--border-radius-full);
+  margin: 0 auto 40px;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 768px) {
+  section { padding: 50px 0; }
+  .section-header h2 { font-size: 1.8rem; }
+  .btn { padding: 10px 20px; font-size: 0.95rem; }
+}
